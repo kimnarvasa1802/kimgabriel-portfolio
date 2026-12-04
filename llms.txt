@@ -12,7 +12,7 @@
 
 ## Pages
 - [Home](https://portfolio.kimpose.com/): services, featured work, process, FAQ
-- [All work](https://portfolio.kimpose.com/work): 11 live client websites
+- [All work](https://portfolio.kimpose.com/work): 12 live projects, 11 client websites and 1 web app (Resume Builder)
 
 ## Products
 - [Resume Builder](https://resume.kimpose.com/): free resume and cover letter builder with ATS-friendly templates. Built and run by Kim Gabriel. Code: https://github.com/kimnarvasa1802/resume-builder
