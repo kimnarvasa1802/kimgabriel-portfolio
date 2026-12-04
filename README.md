@@ -13,6 +13,8 @@ Live site: https://portfolio.kimpose.com
 | `index.html` | Home page |
 | `work.html` | All work (served at `/work`) |
 | `404.html` | Not-found page |
+| `site.css` | Shared business style (dark, amber, Geist); loaded after each page's inline styles |
+| `fonts/` | Self-hosted Geist fonts (OFL) |
 | `img/` | Project screenshots, photo and share image |
 | `_headers` | Cloudflare security and cache headers |
 | `functions/_middleware.js` | Redirects the old kimgabriel.pages.dev address to portfolio.kimpose.com |

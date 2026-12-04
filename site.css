@@ -1,0 +1,57 @@
+/* Business style (dark dev-tool, amber accent, Geist), shared by index.html and work.html.
+   Loaded after each page's inline <style>, so these rules win. Source: recall-api/docs/DESIGN.md */
+@font-face{font-family:Geist;src:url(/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(/fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --bg:#09090b; --surface:#111114; --ink:#fafafa; --muted:#a1a1aa; --dim:#71717a; --line:rgb(255 255 255 / .08);
+  --accent:#fbbf24; --accent-2:#818cf8; --accent-soft:rgb(251 191 36 / .10); --pop:#fbbf24; --pop-ink:#09090b; --ok:#34d399;
+  --frame:#111114; --glass:rgb(255 255 255 / .03); --shadow:0 18px 40px -22px rgb(0 0 0 / .9);
+  --display:Geist,system-ui,sans-serif; --body:Geist,system-ui,sans-serif; --mono:"Geist Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+body{font-size:16px;line-height:1.65}
+/* fading 56px grid with soft amber/indigo glows at the top */
+body::after{content:"";position:fixed;inset:0 0 auto;height:720px;z-index:-1;pointer-events:none;
+  background:radial-gradient(600px 300px at 20% 0,rgb(251 191 36 / .10),transparent 70%),
+    radial-gradient(600px 300px at 85% 10%,rgb(129 140 248 / .10),transparent 70%),
+    linear-gradient(var(--line) 1px,transparent 1px) 0 0/56px 56px,
+    linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/56px 56px;
+  -webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+h1,h2,h3{font-weight:600!important;letter-spacing:-.03em}
+.hero h1,.page-head h1{letter-spacing:-.04em;line-height:1.04}
+.eyebrow{font-family:var(--body);font-size:.9rem;font-weight:500;letter-spacing:0;text-transform:none}
+.nav{background:rgb(9 9 11 / .7);backdrop-filter:blur(12px)}
+.brand{font-weight:600}
+
+/* buttons */
+.btn{border-width:1px;border-radius:10px}
+.btn-primary{box-shadow:0 8px 24px -12px rgb(251 191 36 / .8)}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-ghost{background:rgb(255 255 255 / .04)}
+
+/* glass surfaces */
+.feat,.svc-panel,details,.faq-ask,.private,.final{background:var(--glass);backdrop-filter:blur(16px)}
+.band{background:rgb(255 255 255 / .015)}
+.hero{background:none;animation:up .6s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.proof b{font-weight:600;letter-spacing:-.03em}
+.avail::before{background:var(--ok)}
+.cut .blk{background:linear-gradient(135deg,var(--accent),#f59e0b)}
+.frame-link .shot::after{background:rgb(9 9 11 / .55)}
+.filters button{background:var(--glass)}
+.filters button[aria-pressed="true"]{background:var(--accent);color:var(--pop-ink);border-color:var(--accent)}
+
+/* final call to action: glass card with an amber glow instead of the old inverted block */
+.final{--bg:#09090b;--ink:#fafafa;--accent:#fbbf24;color:var(--ink);border:1px solid var(--line);
+  background:radial-gradient(700px 260px at 0 0,rgb(251 191 36 / .14),transparent 70%),var(--glass)}
+.final h2{color:var(--ink)}
+.final p{color:var(--muted)}
+.final .btn-ghost{color:var(--ink);border-color:var(--line)}
+.final .mailnote,.final .mailnote code{color:var(--muted)}
+
+/* footer links */
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+@media (prefers-reduced-motion:reduce){.hero{animation:none}}
+@media (forced-colors:active){.btn,details,.feat{border:1px solid CanvasText}}

@@ -14,6 +14,9 @@
 - [Home](https://portfolio.kimpose.com/): services, featured work, process, FAQ
 - [All work](https://portfolio.kimpose.com/work): 11 live client websites
 
+## Products
+- [Recall Monitor](https://recallmonitor.kimpose.com/): product recall checker and API for online sellers (US, EU, UK, Canada, France official recall lists). Built and run by Kim Gabriel.
+
 ## Links
 - GitHub: https://github.com/kimnarvasa1802
 - Contact: WhatsApp and email buttons on the home page (https://portfolio.kimpose.com/#start)
