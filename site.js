@@ -76,4 +76,17 @@
       });
     });
   }
+
+  // Live clocks in the "Why me" card; the dot is on during my working hours (9 PM to 6 AM Manila).
+  var clocks=document.getElementById("clocks"),live=document.getElementById("live");
+  if(clocks&&live&&window.Intl){
+    var tick=function(){
+      var now=new Date();
+      clocks.querySelectorAll("dd[data-tz]").forEach(function(d){d.textContent=new Intl.DateTimeFormat("en-US",{timeZone:d.getAttribute("data-tz"),hour:"numeric",minute:"2-digit"}).format(now)});
+      var h=+new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Manila",hour:"numeric",hourCycle:"h23"}).format(now),on=h>=21||h<6;
+      live.classList.toggle("on",on);
+      live.lastChild.textContent=on?"In my working hours now":"Back at 9 PM Philippine time";
+    };
+    try{tick();clocks.hidden=false;setInterval(tick,30000)}catch(e){}
+  }
 })();

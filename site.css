@@ -85,3 +85,59 @@ details[open]{border-color:rgb(255 255 255 / .16);box-shadow:none}
 .quote blockquote p{color:var(--ink);font-size:1rem;line-height:1.65}
 .quote figcaption{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
 .quote figcaption span{color:var(--muted)}
+
+/* Why me: card grid with a live clock and the workflow */
+.why{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.why div{padding:0;border:0}
+.why>div{padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--surface);min-width:0}
+.why .n{display:block;font-family:var(--mono);font-size:.78rem;color:var(--dim);margin-bottom:20px}
+.why-clock{grid-row:span 2;display:flex;flex-direction:column}
+.why-clock h3{margin-top:20px}
+.live{display:inline-flex;align-items:center;gap:10px;font-size:.88rem;color:var(--muted)}
+.live i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--dim)}
+.live.on i{background:var(--ok);box-shadow:0 0 0 4px rgb(52 211 153 / .14)}
+.clocks{margin:auto 0 0;padding-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.clocks dt{font-size:.82rem;color:var(--muted)}
+.clocks dd{margin:2px 0 0;font-family:var(--mono);font-size:1.5rem;font-variant-numeric:tabular-nums;color:var(--ink);letter-spacing:-.02em}
+.clocks div:last-child dd{color:var(--accent)}
+.why-flow{grid-column:1/-1;display:grid;gap:20px}
+.why-flow p{max-width:68ch}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.flow li{display:flex;align-items:center;gap:12px;font-size:.9rem}
+.flow li span{padding:8px 14px;border:1px solid var(--line);border-radius:999px;white-space:nowrap}
+.flow li:not(:last-child)::after{content:"\2192";color:var(--dim)}
+.flow li:last-child span{border-color:var(--ink);color:var(--ink)}
+@media (max-width:900px){.why{grid-template-columns:1fr 1fr}.why-clock{grid-column:1/-1;grid-row:auto}}
+@media (max-width:600px){.why{grid-template-columns:1fr}.flow{flex-direction:column;align-items:flex-start;gap:6px}.flow li{flex-direction:column;align-items:flex-start;gap:6px}.flow li:not(:last-child)::after{content:"\2193";padding-left:16px}}
+
+/* How it works: numbered track */
+.steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.step{position:relative;padding-top:0;border-top:0}
+.step::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;margin-bottom:20px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-family:var(--mono);font-size:.9rem;color:var(--ink);letter-spacing:0;position:relative;z-index:1}
+.step:first-child::before{background:var(--accent);border-color:var(--accent);color:var(--pop-ink)}
+.step:not(:last-child)::after{content:"";position:absolute;top:20px;left:40px;right:-24px;height:1px;background:var(--line)}
+@media (max-width:760px){
+  .steps{grid-template-columns:1fr;gap:28px}
+  .step{padding-left:60px;min-height:40px}
+  .step::before{position:absolute;left:0;top:0;margin:0}
+  .step h3{margin-top:8px}
+  .step:not(:last-child)::after{top:40px;bottom:-28px;left:20px;right:auto;width:1px;height:auto}
+}
+
+/* About me: intro and facts beside an experience timeline */
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:64px;align-items:start}
+.xp-side{position:sticky;top:100px}
+.xp-facts{margin:28px 0 0;border-top:1px solid var(--line)}
+.xp-facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.xp-facts dt{color:var(--muted)}
+.xp-facts dd{margin:0;text-align:right}
+.xp-h{font-size:.95rem;font-weight:500;color:var(--muted);margin-bottom:24px}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:4px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.timeline .role{position:relative;padding:0 0 32px 36px;border-top:0}
+.timeline .role:last-child{padding-bottom:0}
+.timeline .role::before{content:"";position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:50%;background:var(--surface);border:1px solid var(--dim)}
+.timeline .role.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.timeline .role.now .yr{color:var(--accent)}
+.timeline .role h3{font-size:1.15rem;margin:6px 0}
+@media (max-width:860px){.xp{grid-template-columns:1fr;gap:40px}.xp-side{position:static}}
