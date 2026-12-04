@@ -8,7 +8,7 @@
 - WordPress websites: I customize and manage WordPress sites with page builders, so they look credible and stay easy to update.
 - Custom websites: I build the site from scratch with React and Next.js, with one clear goal and one clear button.
 - Store and website management: I keep your website or online store updated, fixed and improving, so you can focus on your business.
-- Website migration: I migrated 500+ websites (2,500+ pages) from one website builder to another at IONOS.
+- Website migration: At IONOS I migrated 200+ websites (700+ pages) on my own, from one website builder to another.
 
 ## Pages
 - [Home](https://portfolio.kimpose.com/): services, featured work, process, FAQ
