@@ -15,7 +15,7 @@
 - [All work](https://portfolio.kimpose.com/work): 11 live client websites
 
 ## Products
-- [Recall Monitor](https://recallmonitor.kimpose.com/): product recall checker and API for online sellers (US, EU, UK, Canada, France official recall lists). Built and run by Kim Gabriel.
+- [Resume Builder](https://resume.kimpose.com/): free resume and cover letter builder with ATS-friendly templates. Built and run by Kim Gabriel. Code: https://github.com/kimnarvasa1802/resume-builder
 
 ## Links
 - GitHub: https://github.com/kimnarvasa1802
