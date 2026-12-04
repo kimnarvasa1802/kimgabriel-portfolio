@@ -74,5 +74,17 @@ details[open]{border-color:rgb(255 255 255 / .16);box-shadow:none}
 .feat a.frame-link:hover img,.card a.frame-link:hover img{transform:none}
 .btn-ghost:hover{border-color:rgb(255 255 255 / .24)}
 
+/* own product strip on the home page, kept apart from client work */
+.own{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:32px;align-items:center;margin-top:48px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.own a.frame-link{display:block;text-decoration:none;min-width:0;color:inherit}
+.own .frame{border-radius:10px}
+.own h3{font-size:1.35rem;margin:6px 0 8px}
+.own p{color:var(--muted);max-width:56ch}
+.own-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:16px}
+.own .visit{margin-top:0}
+.own .visit.quiet{color:var(--muted)}
+.own .visit.quiet:hover{color:var(--ink)}
+@media (max-width:700px){.own{grid-template-columns:1fr;gap:20px;padding:20px}}
+
 @media (prefers-reduced-motion:reduce){.hero{animation:none}}
 @media (forced-colors:active){.btn,details,.feat{border:1px solid CanvasText}}

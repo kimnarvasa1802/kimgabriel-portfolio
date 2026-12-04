@@ -11,7 +11,7 @@
 - Website migration: I migrated 500+ websites (2,500+ pages) from one website builder to another at IONOS.
 
 ## Pages
-- [Home](https://portfolio.kimpose.com/): services, featured work, process, FAQ
+- [Home](https://portfolio.kimpose.com/): services, featured work, Resume Builder, process, FAQ
 - [All work](https://portfolio.kimpose.com/work): 12 live projects, 11 client websites and 1 web app (Resume Builder)
 
 ## Products
