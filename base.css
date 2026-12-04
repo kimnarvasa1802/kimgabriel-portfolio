@@ -291,3 +291,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .cut{aspect-ratio:960/985;margin-top:36px}
 .portrait-wrap .badge{top:50px}
 
+
+/* case study pages (work/<slug>.html) */
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:.9rem;color:var(--muted);margin-bottom:20px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink);text-decoration:underline}
+.crumbs [aria-current]{color:var(--ink)}
+.cs-head h1{max-width:24ch}
+.cs{padding-block:40px 0}
+.cs-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
+.cs-grid a.frame-link{display:block;text-decoration:none;min-width:0;color:inherit}
+.cs-body h2{font-size:1.25rem;max-width:none;margin:28px 0 10px}
+.cs-body h2:first-child{margin-top:0}
+.cs-body p{color:var(--muted);max-width:60ch}
+.cs-body .checks{margin-top:8px}
+.cs-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:28px}
+.cs-links .visit{margin-top:0}
+.visit.quiet{color:var(--muted)}
+.visit.quiet:hover{color:var(--ink)}
+.cs-cta{padding-top:80px}
+@media (max-width:900px){.cs-grid{grid-template-columns:1fr;gap:28px}}
+.visit-row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px}
+.visit-row .visit{margin-top:0}
