@@ -14,6 +14,7 @@ Live site: https://portfolio.kimpose.com
 | `work.html` | All work (served at `/work`) |
 | `404.html` | Not-found page |
 | `site.js` | Shared script: email links (address built in JS, never in the HTML), copy button, service tabs, work filters |
+| `base.css` | Base layout and component styles shared by every page (no inline `<style>` blocks) |
 | `site.css` | Shared business style (dark, amber, Geist); loaded after each page's inline styles |
 | `fonts/` | Self-hosted Geist fonts (OFL) |
 | `img/` | Project screenshots, photo and share image |
