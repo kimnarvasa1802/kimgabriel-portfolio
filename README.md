@@ -15,6 +15,7 @@ Live site: https://portfolio.kimpose.com
 | `404.html` | Not-found page |
 | `img/` | Project screenshots, photo and share image |
 | `_headers` | Cloudflare security and cache headers |
+| `functions/_middleware.js` | Redirects the old kimgabriel.pages.dev address to portfolio.kimpose.com |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Search and AI-search files |
 
 ## Editing
