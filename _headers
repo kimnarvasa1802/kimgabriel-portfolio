@@ -8,7 +8,10 @@
 /img/*
   Cache-Control: public, max-age=604800
 
-# Keep preview deployments (hash.kimgabriel.pages.dev) out of search results.
-# Production (kimgabriel.pages.dev) is NOT matched by this pattern.
+# Only portfolio.kimpose.com should be indexed: keep preview builds (hash.kimgabriel.pages.dev)
+# and the old kimgabriel.pages.dev address out of search results.
 https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:project.pages.dev/*
   X-Robots-Tag: noindex

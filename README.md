@@ -1,7 +1,7 @@
 # Kim Gabriel portfolio
 
 Static portfolio site for Kim Gabriel (Gabriel Kim Narvasa), a Shopify and WordPress developer.
-Live site: https://kimgabriel.pages.dev
+Live site: https://portfolio.kimpose.com
 
 ## How it works
 - Plain HTML, CSS and a little JavaScript. There is no build step.
