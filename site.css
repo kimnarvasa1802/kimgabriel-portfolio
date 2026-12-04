@@ -77,3 +77,11 @@ details[open]{border-color:rgb(255 255 255 / .16);box-shadow:none}
 
 @media (prefers-reduced-motion:reduce){.hero{animation:none}}
 @media (forced-colors:active){.btn,details,.feat{border:1px solid CanvasText}}
+
+/* Client feedback */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:36px}
+.quote{margin:0;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-width:0}
+.quote blockquote{margin:0}
+.quote blockquote p{color:var(--ink);font-size:1rem;line-height:1.65}
+.quote figcaption{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.quote figcaption span{color:var(--muted)}
