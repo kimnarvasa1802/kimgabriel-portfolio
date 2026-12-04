@@ -4,9 +4,17 @@ Allow: /
 # AI search crawlers are welcome
 User-agent: OAI-SearchBot
 Allow: /
+User-agent: ChatGPT-User
+Allow: /
 User-agent: Claude-SearchBot
 Allow: /
 User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://portfolio.kimpose.com/sitemap.xml

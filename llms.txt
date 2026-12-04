@@ -10,6 +10,13 @@
 - Store and website management: I keep your website or online store updated, fixed and improving, so you can focus on your business.
 - Website migration: At IONOS I migrated 200+ websites (700+ pages) on my own, from one website builder to another.
 
+## Experience
+- 2026 to now: Builder of Resume Builder (Next.js and TypeScript), live at https://resume.kimpose.com/
+- 2023 to now: Freelance Shopify and WordPress developer, part-time, per project
+- Sep 2025 to Mar 2026: Website Migration Specialist at IONOS Philippines; migrated 200+ websites (700+ pages) on my own
+- 2024 and 2025: Full Stack Developer Intern at TechMate and AIA Philippines (ASP.NET MVC and C#)
+- 2021 to 2025: BS Information Technology, Asian College of Technology
+
 ## Pages
 - [Home](https://portfolio.kimpose.com/): services, featured work, process, FAQ
 - [All work](https://portfolio.kimpose.com/work): 11 live client websites, plus my own project Resume Builder
