@@ -10,13 +10,6 @@
   color-scheme:dark;
 }
 body{font-size:16px;line-height:1.65}
-/* fading 56px grid with soft amber/indigo glows at the top */
-body::after{content:"";position:fixed;inset:0 0 auto;height:720px;z-index:-1;pointer-events:none;
-  background:radial-gradient(600px 300px at 20% 0,rgb(251 191 36 / .10),transparent 70%),
-    radial-gradient(600px 300px at 85% 10%,rgb(129 140 248 / .10),transparent 70%),
-    linear-gradient(var(--line) 1px,transparent 1px) 0 0/56px 56px,
-    linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/56px 56px;
-  -webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
 h1,h2,h3{font-weight:600!important;letter-spacing:-.03em}
 .hero h1,.page-head h1{letter-spacing:-.04em;line-height:1.04}
 .eyebrow{font-family:var(--body);font-size:.9rem;font-weight:500;letter-spacing:0;text-transform:none}
@@ -28,26 +21,25 @@ h1,h2,h3{font-weight:600!important;letter-spacing:-.03em}
 .nav-links .btn,.sticky-cta .btn{white-space:nowrap}
 /* very small phones: the nav row can't fit brand, Work and the button, and the bottom bar already has Message me */
 @media (max-width:360px){.nav-links a[href="#work"]{display:none}}
-.btn-primary{box-shadow:0 8px 24px -12px rgb(251 191 36 / .8)}
+.btn-primary{box-shadow:none}
 .btn-primary:hover{filter:brightness(1.08)}
 .btn-ghost{background:rgb(255 255 255 / .04)}
 
-/* glass surfaces */
-.feat,.svc-panel,details,.faq-ask,.private,.final{background:var(--glass);backdrop-filter:blur(16px)}
+/* plain raised surfaces: depth from a surface step and a hairline, no glass */
+.feat,.svc-panel,details,.faq-ask,.private,.final{background:var(--surface);backdrop-filter:none;box-shadow:none}
 .band{background:rgb(255 255 255 / .015)}
 .hero{background:none;animation:up .6s ease-out both}
 /* transform only: starting the hero at opacity 0 would delay the largest paint */
 @keyframes up{from{transform:translateY(12px)}}
 .proof b{font-weight:600;letter-spacing:-.03em}
 .avail::before{background:var(--ok)}
-.cut .blk{background:linear-gradient(135deg,var(--accent),#f59e0b)}
+.cut .blk{background:var(--accent)}
 .frame-link .shot::after{background:rgb(9 9 11 / .55)}
-.filters button{background:var(--glass)}
+.filters button{background:var(--surface)}
 .filters button[aria-pressed="true"]{background:var(--accent);color:var(--pop-ink);border-color:var(--accent)}
 
-/* final call to action: glass card with an amber glow instead of the old inverted block */
-.final{--bg:#09090b;--ink:#fafafa;--accent:#fbbf24;color:var(--ink);border:1px solid var(--line);
-  background:radial-gradient(700px 260px at 0 0,rgb(251 191 36 / .14),transparent 70%),var(--glass)}
+/* final call to action: plain raised surface */
+.final{--bg:#09090b;--ink:#fafafa;--accent:#fbbf24;color:var(--ink);border:1px solid var(--line);background:var(--surface)}
 .final h2{color:var(--ink)}
 .final p{color:var(--muted)}
 .final .btn-ghost{color:var(--ink);border-color:var(--line)}
@@ -56,6 +48,31 @@ h1,h2,h3{font-weight:600!important;letter-spacing:-.03em}
 /* footer links */
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--ink)}
+
+/* polish: amber only marks actions, links and the selection */
+.eyebrow,.kind,.role .yr,.step::before,.sv-l,.card[data-c="app"] .kind{color:var(--muted)}
+.kind,.step::before,.sv-l{text-transform:none;letter-spacing:0}
+.kind{font-size:.8rem}
+.proof b{color:var(--ink)}
+.step{border-top:1px solid var(--line)}
+.checks li::before{border-color:var(--muted)}
+.chev{background:none;color:var(--muted)}
+details[open] .chev{background:none;color:var(--ink)}
+details:hover{border-color:rgb(255 255 255 / .16)}
+details[open]{border-color:rgb(255 255 255 / .16);box-shadow:none}
+.svc-tabs button[aria-selected="true"]{border-color:rgb(255 255 255 / .16);box-shadow:none}
+.svc-panel{box-shadow:none}
+.chips span{border-radius:6px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.filters button{border-radius:10px}
+.avail,.portrait-wrap .badge{border-radius:10px}
+.avail,.portrait-wrap .badge,.frame{box-shadow:none}
+
+/* motion: color and surface changes only, nothing jumps or zooms */
+.btn{transition:background-color .15s ease,border-color .15s ease,color .15s ease,filter .15s ease}
+.btn:hover{transform:none}
+.btn:active{transform:scale(.98)}
+.feat a.frame-link:hover img,.card a.frame-link:hover img{transform:none}
+.btn-ghost:hover{border-color:rgb(255 255 255 / .24)}
 
 @media (prefers-reduced-motion:reduce){.hero{animation:none}}
 @media (forced-colors:active){.btn,details,.feat{border:1px solid CanvasText}}
