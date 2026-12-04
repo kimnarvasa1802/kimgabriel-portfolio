@@ -26,7 +26,7 @@ Live site: https://portfolio.kimpose.com
 Project cards on the home and work pages are plain HTML, so edit them directly.
 Update the FAQ text in the page and in its JSON-LD block together so they match.
 Keep scripts in `site.js`: the Content-Security-Policy blocks inline scripts and `on...=` attributes.
-Never write the email address in the HTML; `site.js` fills it into `data-mail` links and `data-email` spots.
+Never write the email address (contact@kimpose.com) in the HTML; `site.js` fills it into `data-mail` links and `data-email` spots.
 
 ## Preview locally
 Run `python -m http.server 8000` in this folder, then open http://localhost:8000

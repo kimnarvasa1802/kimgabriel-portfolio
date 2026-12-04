@@ -2,7 +2,7 @@
 // Content-Security-Policy in _headers can use script-src 'self' without hashes.
 (function(){
   // The email address is built here, never written in the HTML, so simple scrapers can't harvest it.
-  var EMAIL=["gabrielnarvasa31","gmail.com"].join("@");
+  var EMAIL=["contact","kimpose.com"].join("@");
   function mailto(subject){return "mailto:"+EMAIL+"?subject="+encodeURIComponent(subject)}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 
