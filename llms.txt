@@ -1,8 +1,9 @@
 # Kim Gabriel (Gabriel Kim Narvasa)
 
-> Shopify and WordPress specialist and web developer in Cebu, Philippines. Customizes themes, sets up products and manages Shopify and WordPress stores and websites, and builds custom websites and web apps from scratch with Next.js, React, TypeScript and Tailwind CSS. Works AI-assisted and spec-driven: AI is the tool, Kim reviews every part and makes every decision. Works remotely, in US-friendly hours (9 PM to 6 AM Philippine time).
+> Shopify and WordPress specialist and web developer in Cebu, Philippines. Customizes themes, sets up products and manages Shopify and WordPress stores and websites, and builds custom websites and web apps from scratch with Next.js, React, TypeScript and Tailwind CSS. Works spec-driven and AI-assisted: AI is the tool, Kim reviews every part and makes every decision. Works remotely, in US-friendly hours (9 PM to 6 AM Philippine time).
 
 ## Services
+- Small business website: Run a local business or service? I build a clean 1 to 5 page website with online booking, so customers can find you, trust you and book you from their phone. Booking with a calendar tool like Calendly, or a booking form that emails each request with a simple dashboard. Free quote.
 - Your business idea: Have an idea, or a business that needs more customers? Tell me what you want to achieve and I will build the website or store around it and keep it updated.
 - Shopify stores: Already have a store? I customize your theme in Shopify Liquid, build custom sections and features, and keep it updated, so it is cleaner and easier to buy from on a phone.
 - WordPress websites: I customize and manage WordPress sites with page builders, so they look credible and stay easy to update.
