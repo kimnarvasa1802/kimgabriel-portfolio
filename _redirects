@@ -1,3 +1,6 @@
 # Case-study pages were removed; send old links to the work list.
 /work/c2-vehicles /work 301
 /work/dumpster-on-demand /work 301
+
+# Browsers and some crawlers ask for /favicon.ico by default; send them to the SVG icon.
+/favicon.ico /favicon.svg 301
