@@ -7,12 +7,12 @@
 - Your business idea: Have an idea, or a business that needs more customers? Tell me what you want to achieve and I will build the website or store around it and keep it updated.
 - Shopify stores: Already have a store? I customize your theme in Shopify Liquid, build custom sections and features, and keep it updated, so it is cleaner and easier to buy from on a phone.
 - WordPress websites: I customize and manage WordPress sites with page builders, so they look credible and stay easy to update.
-- Custom websites: I build the site from scratch with React and Next.js, with one clear goal and one clear button.
+- Custom websites and web apps: I build websites and web apps from scratch with React, Next.js and TypeScript, planned as a spec and built around one clear goal.
 - Store and website management: I keep your website or online store updated, fixed and improving, so you can focus on your business.
 - Website migration: At IONOS I migrated 200+ websites (700+ pages) on my own, from one website builder to another.
 
 ## Experience
-- 2023 to now: Freelance Shopify and WordPress developer, part-time, per project. Customizes, manages and maintains Shopify and WordPress sites, builds custom React and Next.js sites, and builds own web tools like Resume Builder (https://resume.kimpose.com/)
+- 2023 to now: Freelance Shopify, WordPress & Web Developer, part-time, per project. Customizes, manages and maintains Shopify and WordPress sites, builds custom React and Next.js sites, and builds own web tools like Resume Builder (https://resume.kimpose.com/)
 - Sep 2025 to Mar 2026: Website Migration Specialist at IONOS Philippines; migrated 200+ websites (700+ pages) on my own
 - 2024 and 2025: Full Stack Developer Intern at TechMate and AIA Philippines (ASP.NET MVC and C#)
 - 2021 to 2025: BS Information Technology, Asian College of Technology

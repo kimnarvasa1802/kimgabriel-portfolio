@@ -293,3 +293,4 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .cut{aspect-ratio:960/985;margin-top:36px}
 .portrait-wrap .badge{top:50px}
 
+.nw{white-space:nowrap}
