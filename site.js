@@ -11,6 +11,41 @@
     root.querySelectorAll("a[data-mail]").forEach(function(a){a.href=mailto(a.getAttribute("data-mail")||"Website inquiry")});
   }
   fillMail(document);
+
+  // "Email me" opens a small chooser: a mailto link does nothing on devices with no email app set up.
+  var mm=null,mmFrom=null;
+  function closeMail(){if(mm){mm.remove();mm=null;if(mmFrom)mmFrom.setAttribute("aria-expanded","false")}}
+  function openMail(a){
+    closeMail();
+    var sub=a.getAttribute("data-mail")||"Website inquiry",e=encodeURIComponent(EMAIL),su=encodeURIComponent(sub);
+    mm=document.createElement("div");mm.className="mail-menu";mm.setAttribute("role","dialog");mm.setAttribute("aria-label","Email Kim");
+    mm.innerHTML='<p>'+esc(EMAIL)+'</p>'+
+      '<a target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to='+e+'&su='+su+'">Gmail</a>'+
+      '<a target="_blank" rel="noopener" href="https://outlook.live.com/mail/0/deeplink/compose?to='+e+'&subject='+su+'">Outlook</a>'+
+      '<a href="'+mailto(sub)+'">Email app</a>'+
+      '<button type="button">Copy address</button>';
+    document.body.appendChild(mm);
+    var r=a.getBoundingClientRect(),w=mm.offsetWidth,h=mm.offsetHeight;
+    var left=Math.min(Math.max(8,r.left),innerWidth-w-8),top=r.bottom+8;
+    if(top+h>innerHeight-8)top=Math.max(8,r.top-h-8);
+    mm.style.left=left+"px";mm.style.top=top+"px";
+    mmFrom=a;a.setAttribute("aria-expanded","true");
+    var cb=mm.querySelector("button");
+    cb.addEventListener("click",function(){
+      var done=function(){cb.textContent="Copied"};
+      if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(EMAIL).then(done,function(){});
+      else{var rg=document.createRange();rg.selectNodeContents(mm.querySelector("p"));var sl=getSelection();sl.removeAllRanges();sl.addRange(rg);cb.textContent="Selected"}
+    });
+    mm.querySelectorAll("a").forEach(function(x){x.addEventListener("click",function(){setTimeout(closeMail,0)})});
+    mm.querySelector("a").focus();
+  }
+  document.addEventListener("click",function(ev){
+    var a=ev.target.closest&&ev.target.closest("a[data-mail]");
+    if(a){ev.preventDefault();if(mm&&mmFrom===a)closeMail();else openMail(a);return}
+    if(mm&&!mm.contains(ev.target))closeMail();
+  });
+  document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&mm){var f=mmFrom;closeMail();if(f)f.focus()}});
+  addEventListener("scroll",closeMail,{passive:true});addEventListener("resize",closeMail);
   document.querySelectorAll("[data-email]").forEach(function(c){c.textContent=EMAIL});
   document.querySelectorAll(".mail-line[hidden]").forEach(function(s){s.hidden=false});
 

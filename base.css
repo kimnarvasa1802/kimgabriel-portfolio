@@ -294,3 +294,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .portrait-wrap .badge{top:50px}
 
 .nw{white-space:nowrap}
+
+.mail-menu{position:fixed;z-index:60;min-width:220px;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);display:grid;gap:2px}
+.mail-menu p{margin:0;padding:8px 10px 10px;font-size:.85rem;color:var(--muted);border-bottom:1px solid var(--line);margin-bottom:4px;user-select:all}
+.mail-menu a,.mail-menu button{display:block;width:100%;text-align:left;padding:10px;border:0;border-radius:9px;background:none;color:var(--ink);font:inherit;font-size:.95rem;text-decoration:none;cursor:pointer}
+.mail-menu a:hover,.mail-menu button:hover,.mail-menu a:focus-visible,.mail-menu button:focus-visible{background:rgb(255 255 255 / .06);outline:none}
