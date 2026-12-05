@@ -25,5 +25,8 @@
 - [Resume Builder](https://resume.kimpose.com/): free resume and cover letter builder with ATS-friendly templates. Built and run by Kim Gabriel. Code: https://github.com/kimnarvasa1802/resume-builder
 
 ## Links
+- LinkedIn: https://www.linkedin.com/in/gabriel-kim-narvasa-a605922a7/
+- Upwork: https://www.upwork.com/freelancers/~018a8afa86ee033b8f
+- OnlineJobs.ph: https://v2.onlinejobs.ph/jobseekers/info/4402053
 - GitHub: https://github.com/kimnarvasa1802
 - Contact: WhatsApp and email buttons on the home page (https://portfolio.kimpose.com/#start)
